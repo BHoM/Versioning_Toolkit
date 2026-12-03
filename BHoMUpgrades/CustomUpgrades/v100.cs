@@ -217,7 +217,7 @@ namespace BH.Upgraders
 
             if (string.IsNullOrWhiteSpace(name))
             {
-                item.Remove(property);
+                item.Remove(property); 
                 return;
             }
 
