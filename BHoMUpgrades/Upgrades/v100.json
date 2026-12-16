@@ -1,0 +1,500 @@
+{
+  "Namespace": {
+    "ToNew": {
+      
+    },
+    "ToOld": {
+      
+    }
+  },
+  "Type": {
+    "ToNew": {
+      "BH.oM.Adapters.OneClickLCA.RICSCategory": "BH.oM.Classification.Element.RICSCategory",
+      "BH.oM.Structure.Elements.EdgeCondition": "BH.oM.Structure.FloorSystem.EdgeCondition",
+      "BH.oM.Structure.FloorSystem.FloorConfigurations.HybridConcreteOnTimber": "BH.oM.Structure.FloorSystem.HybridConcreteOnTimber",
+      "BH.oM.Structure.FloorSystem.FloorConfigurations.HybridTimberOnConcrete": "BH.oM.Structure.FloorSystem.HybridTimberOnConcrete",
+      "BH.oM.Structure.FloorSystem.FloorConfigurations.HybridTimberOnConcreteAndTimber": "BH.oM.Structure.FloorSystem.HybridTimberOnConcreteAndTimber",
+      "BH.oM.Structure.FloorSystem.FloorConfigurations.HybridTimberOnSteel": "BH.oM.Structure.FloorSystem.HybridTimberOnSteel",
+      "BH.oM.Adapters.OpenAI.Commands.ExecutePrompt": "BH.oM.Adapters.OpenAI.Commands.GenerateChatCompletion",
+      "BH.Revit.oM.UI.PinnedItemInfo": "BH.Revit.oM.UI.PinnedButton",
+      "BH.Revit.oM.UI.ExcelInterop.ExcelPullRequest": "BH.Revit.oM.UI.ExcelInterop.FileSettingsPayload",
+      "BH.Revit.oM.UI.ExcelInterop.ExcelPushRequest": "BH.Revit.oM.UI.ExcelInterop.ExcelPushPayload",
+      "BH.Adapter.RFEM6.RFEM6AdapterV12_11": "BH.Adapter.RFEM6.RFEM6Adapter",
+      "BH.Adapter.RFEM6.RFEM6AdapterV8_2": "BH.Adapter.RFEM6.RFEM6Adapter",
+      "BH.oM.Structure.FloorSystem.UnitSystem": "BH.oM.Structure.Display.UnitSystem"
+    },
+    "ToOld": {
+      "BH.oM.Classification.Element.RICSCategory": "BH.oM.Adapters.OneClickLCA.RICSCategory",
+      "BH.oM.Structure.FloorSystem.EdgeCondition": "BH.oM.Structure.Elements.EdgeCondition",
+      "BH.oM.Structure.FloorSystem.HybridConcreteOnTimber": "BH.oM.Structure.FloorSystem.FloorConfigurations.HybridConcreteOnTimber",
+      "BH.oM.Structure.FloorSystem.HybridTimberOnConcrete": "BH.oM.Structure.FloorSystem.FloorConfigurations.HybridTimberOnConcrete",
+      "BH.oM.Structure.FloorSystem.HybridTimberOnConcreteAndTimber": "BH.oM.Structure.FloorSystem.FloorConfigurations.HybridTimberOnConcreteAndTimber",
+      "BH.oM.Structure.FloorSystem.HybridTimberOnSteel": "BH.oM.Structure.FloorSystem.FloorConfigurations.HybridTimberOnSteel",
+      "BH.oM.Adapters.OpenAI.Commands.GenerateChatCompletion": "BH.oM.Adapters.OpenAI.Commands.ExecutePrompt",
+      "BH.Revit.oM.UI.PinnedButton": "BH.Revit.oM.UI.PinnedItemInfo",
+      "BH.Revit.oM.UI.ExcelInterop.FileSettingsPayload": "BH.Revit.oM.UI.ExcelInterop.ExcelPullRequest",
+      "BH.Revit.oM.UI.ExcelInterop.ExcelPushPayload": "BH.Revit.oM.UI.ExcelInterop.ExcelPushRequest",
+      "BH.Adapter.RFEM6.RFEM6Adapter": "BH.Adapter.RFEM6.RFEM6AdapterV12_11",
+      "BH.oM.Structure.Display.UnitSystem": "BH.oM.Structure.FloorSystem.UnitSystem"
+    }
+  },
+  "Method": {
+    "ToNew": {
+      "BH.Engine.UI.Query.CodeElements()": {
+        "_t": "System.Reflection.MethodBase",
+        "TypeName": "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.Engine.UI.Query, UI_Engine, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null\", \"_bhomVersion\" : \"10.0\" }",
+        "MethodName": "CodeElements",
+        "Parameters": [
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }"
+        ],
+        "_bhomVersion": "10.0"
+      },
+      "BH.Adapter.RFEM6.RFEM6Adapter(System.String, System.Boolean)": {
+        "_t": "System.Reflection.MethodBase",
+        "TypeName": "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.Adapter.RFEM6.RFEM6Adapter, RFEM6_Adapter, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null\", \"_bhomVersion\" : \"10.0\" }",
+        "MethodName": ".ctor",
+        "Parameters": [
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }"
+        ],
+        "_bhomVersion": "10.0"
+      },
+      "BH.Adapter.RFEM6.RFEM6AdapterV12_11(System.String, System.Boolean)": {
+        "_t": "System.Reflection.MethodBase",
+        "TypeName": "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.Adapter.RFEM6.RFEM6Adapter, RFEM6_Adapter, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null\", \"_bhomVersion\" : \"10.0\" }",
+        "MethodName": ".ctor",
+        "Parameters": [
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }"
+        ],
+        "_bhomVersion": "10.0"
+      },
+      "BH.Adapter.RFEM6.RFEM6AdapterV8_2(System.String, System.Boolean)": {
+        "_t": "System.Reflection.MethodBase",
+        "TypeName": "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.Adapter.RFEM6.RFEM6Adapter, RFEM6_Adapter, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null\", \"_bhomVersion\" : \"10.0\" }",
+        "MethodName": ".ctor",
+        "Parameters": [
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }"
+        ],
+        "_bhomVersion": "10.0"
+      },
+      "BH.Revit.Engine.ModelManagement.Compute.ShowExcelTransferDataLogItem(System.Collections.Generic.IEnumerable<BH.Revit.oM.UI.Logging.IRevitLogItem>, System.Boolean)": {
+        "_t": "System.Reflection.MethodBase",
+        "TypeName": "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.Revit.Engine.ModelManagement.Compute, Revit_ModelManagement_Engine_2023, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null\", \"_bhomVersion\" : \"10.0\" }",
+        "MethodName": "ShowExcelTransferDataLogItem",
+        "Parameters": [
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.Collections.Generic.IEnumerable`1, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"GenericArguments\" : [{ \"_t\" : \"System.Type\", \"Name\" : \"BH.Revit.oM.UI.Logging.IRevitLogItem\", \"_bhomVersion\" : \"10.0\" }], \"_bhomVersion\" : \"10.0\" }"
+        ],
+        "_bhomVersion": "10.0"
+      },
+      "BH.Revit.Engine.ElementRelationships.Modify.RotateElement(Autodesk.Revit.DB.FamilyInstance, Autodesk.Revit.DB.XYZ, System.Double)": {
+        "_t": "System.Reflection.MethodBase",
+        "TypeName": "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.Revit.Engine.ElementRelationships.Modify, Revit_ElementRelationships_Engine_2023, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null\", \"_bhomVersion\" : \"10.0\" }",
+        "MethodName": "RotateElement",
+        "Parameters": [
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"Autodesk.Revit.DB.Element, RevitAPI, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"Autodesk.Revit.DB.XYZ, RevitAPI, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.Double, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }"
+        ],
+        "_bhomVersion": "10.0"
+      },
+      "BH.Revit.Engine.Core.Query.IsMatchingOutlineAndLayout(Autodesk.Revit.DB.Family, BH.oM.Geometry.Polyline, BH.oM.Spatial.Layouts.ExplicitLayout, System.Double, BH.oM.Adapters.Revit.Settings.RevitSettings)": {
+        "_t": "System.Reflection.MethodBase",
+        "TypeName": "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.Revit.Engine.Core.Query, Revit_Core_Engine_2023, Version=9.0.0.0, Culture=neutral, PublicKeyToken=null\", \"_bhomVersion\" : \"10.0\" }",
+        "MethodName": "IsMatchingOutlineAndLayout",
+        "Parameters": [
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"Autodesk.Revit.DB.Family, RevitAPI, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.oM.Geometry.Polyline\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.oM.Spatial.Layouts.ExplicitLayout\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.oM.Adapters.Revit.Settings.RevitSettings\", \"_bhomVersion\" : \"10.0\" }"
+        ],
+        "_bhomVersion": "10.0"
+      },
+      "BH.Adapter.Lusas.LusasV17Adapter(System.String, BH.oM.Adapters.Lusas.LusasSettings, System.Boolean)": {
+        "_t": "System.Reflection.MethodBase",
+        "TypeName": "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.Adapter.Lusas.LusasV240Adapter, LusasV240_Adapter, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null\", \"_bhomVersion\" : \"10.0\" }",
+        "MethodName": ".ctor",
+        "Parameters": [
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.oM.Adapters.Lusas.LusasSettings\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }"
+        ],
+        "_bhomVersion": "10.0"
+      },
+      "BH.Adapter.Lusas.LusasV18Adapter(System.String, BH.oM.Adapters.Lusas.LusasSettings, System.Boolean)": {
+        "_t": "System.Reflection.MethodBase",
+        "TypeName": "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.Adapter.Lusas.LusasV240Adapter, LusasV240_Adapter, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null\", \"_bhomVersion\" : \"10.0\" }",
+        "MethodName": ".ctor",
+        "Parameters": [
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.oM.Adapters.Lusas.LusasSettings\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }"
+        ],
+        "_bhomVersion": "10.0"
+      },
+      "BH.Adapter.Lusas.LusasV19Adapter(System.String, BH.oM.Adapters.Lusas.LusasSettings, System.Boolean)": {
+        "_t": "System.Reflection.MethodBase",
+        "TypeName": "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.Adapter.Lusas.LusasV240Adapter, LusasV240_Adapter, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null\", \"_bhomVersion\" : \"10.0\" }",
+        "MethodName": ".ctor",
+        "Parameters": [
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.oM.Adapters.Lusas.LusasSettings\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }"
+        ],
+        "_bhomVersion": "10.0"
+      },
+      "BH.Adapter.Lusas.LusasV191Adapter(System.String, BH.oM.Adapters.Lusas.LusasSettings, System.Boolean)": {
+        "_t": "System.Reflection.MethodBase",
+        "TypeName": "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.Adapter.Lusas.LusasV240Adapter, LusasV240_Adapter, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null\", \"_bhomVersion\" : \"10.0\" }",
+        "MethodName": ".ctor",
+        "Parameters": [
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.oM.Adapters.Lusas.LusasSettings\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }"
+        ],
+        "_bhomVersion": "10.0"
+      },
+      "BH.Adapter.Lusas.LusasV200Adapter(System.String, BH.oM.Adapters.Lusas.LusasSettings, System.Boolean)": {
+        "_t": "System.Reflection.MethodBase",
+        "TypeName": "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.Adapter.Lusas.LusasV240Adapter, LusasV240_Adapter, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null\", \"_bhomVersion\" : \"10.0\" }",
+        "MethodName": ".ctor",
+        "Parameters": [
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.oM.Adapters.Lusas.LusasSettings\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }"
+        ],
+        "_bhomVersion": "10.0"
+      },
+      "BH.Adapter.Lusas.LusasV210Adapter(System.String, BH.oM.Adapters.Lusas.LusasSettings, System.Boolean)": {
+        "_t": "System.Reflection.MethodBase",
+        "TypeName": "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.Adapter.Lusas.LusasV240Adapter, LusasV240_Adapter, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null\", \"_bhomVersion\" : \"10.0\" }",
+        "MethodName": ".ctor",
+        "Parameters": [
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.oM.Adapters.Lusas.LusasSettings\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }"
+        ],
+        "_bhomVersion": "10.0"
+      },
+      "BH.Adapter.Lusas.LusasV211Adapter(System.String, BH.oM.Adapters.Lusas.LusasSettings, System.Boolean)": {
+        "_t": "System.Reflection.MethodBase",
+        "TypeName": "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.Adapter.Lusas.LusasV240Adapter, LusasV240_Adapter, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null\", \"_bhomVersion\" : \"10.0\" }",
+        "MethodName": ".ctor",
+        "Parameters": [
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.oM.Adapters.Lusas.LusasSettings\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }"
+        ],
+        "_bhomVersion": "10.0"
+      },
+      "BH.Engine.LifeCycleAssessment.Query.IResultingModuleValues(BH.oM.LifeCycleAssessment.MaterialFragments.IEnvironmentalMetric, System.Double, BH.oM.LifeCycleAssessment.Configs.IEvaluationConfig, System.Collections.Generic.Dictionary<BH.oM.LifeCycleAssessment.Module, BH.oM.LifeCycleAssessment.MaterialFragments.PrecomputedModuleValues>, System.Object)": {
+        "_t": "System.Reflection.MethodBase",
+        "TypeName": "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.Engine.LifeCycleAssessment.Query, LifeCycleAssessment_Engine, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null\", \"_bhomVersion\" : \"10.0\" }",
+        "MethodName": "ResultingModuleValues",
+        "Parameters": [
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.oM.LifeCycleAssessment.MaterialFragments.IEnvironmentalMetric\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.Double, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.Collections.Generic.Dictionary`2, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"GenericArguments\" : [{ \"_t\" : \"System.Type\", \"Name\" : \"BH.oM.LifeCycleAssessment.Module\", \"_bhomVersion\" : \"10.0\" }, { \"_t\" : \"System.Type\", \"Name\" : \"BH.oM.LifeCycleAssessment.MaterialFragments.PrecomputedModuleValues\", \"_bhomVersion\" : \"10.0\" }], \"_bhomVersion\" : \"10.0\" }"
+        ],
+        "_bhomVersion": "10.0"
+      },
+      "BH.Engine.LifeCycleAssessment.Query.EnvironmentalResults(BH.oM.LifeCycleAssessment.MaterialFragments.IEnvironmentalMetric, System.String, System.String, System.Double, BH.oM.LifeCycleAssessment.Configs.IEvaluationConfig, System.Object)": {
+        "_t": "System.Reflection.MethodBase",
+        "TypeName": "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.Engine.LifeCycleAssessment.Query, LifeCycleAssessment_Engine, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null\", \"_bhomVersion\" : \"10.0\" }",
+        "MethodName": "EnvironmentalResults",
+        "Parameters": [
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.oM.LifeCycleAssessment.MaterialFragments.IEnvironmentalMetric\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.Double, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.oM.LifeCycleAssessment.Configs.IEvaluationConfig\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.Double, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }"
+        ],
+        "_bhomVersion": "10.0"
+      },
+      "BH.Engine.LifeCycleAssessment.Query.EnvironmentalResults(BH.oM.LifeCycleAssessment.MaterialFragments.CombinedLifeCycleAssessmentFactors, System.Double, System.Double, System.String, System.Collections.Generic.List<BH.oM.LifeCycleAssessment.MetricType>, BH.oM.LifeCycleAssessment.Configs.IEvaluationConfig, System.Object)": {
+        "_t": "System.Reflection.MethodBase",
+        "TypeName": "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.Engine.LifeCycleAssessment.Query, LifeCycleAssessment_Engine, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null\", \"_bhomVersion\" : \"10.0\" }",
+        "MethodName": "EnvironmentalResults",
+        "Parameters": [
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.oM.LifeCycleAssessment.MaterialFragments.CombinedLifeCycleAssessmentFactors\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.Double, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.Double, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.Collections.Generic.List`1, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"GenericArguments\" : [{ \"_t\" : \"System.Type\", \"Name\" : \"BH.oM.LifeCycleAssessment.MetricType\", \"_bhomVersion\" : \"10.0\" }], \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.oM.LifeCycleAssessment.Configs.IEvaluationConfig\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }"
+        ],
+        "_bhomVersion": "10.0"
+      },
+      "BH.Engine.LifeCycleAssessment.Query.EnvironmentalResults(BH.oM.LifeCycleAssessment.MaterialFragments.EnvironmentalProductDeclaration, System.Double, System.String, System.Collections.Generic.List<BH.oM.LifeCycleAssessment.MetricType>, BH.oM.LifeCycleAssessment.Configs.IEvaluationConfig, System.Object)": {
+        "_t": "System.Reflection.MethodBase",
+        "TypeName": "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.Engine.LifeCycleAssessment.Query, LifeCycleAssessment_Engine, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null\", \"_bhomVersion\" : \"10.0\" }",
+        "MethodName": "EnvironmentalResults",
+        "Parameters": [
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.oM.LifeCycleAssessment.MaterialFragments.EnvironmentalProductDeclaration\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.Double, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.Collections.Generic.List`1, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"GenericArguments\" : [{ \"_t\" : \"System.Type\", \"Name\" : \"BH.oM.LifeCycleAssessment.MetricType\", \"_bhomVersion\" : \"10.0\" }], \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.oM.LifeCycleAssessment.Configs.IEvaluationConfig\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.Double, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }"
+        ],
+        "_bhomVersion": "10.0"
+      },
+      "BH.Engine.Structure.Create.LoadCombination(System.String, System.Int32, System.Collections.Generic.List<BH.oM.Structure.Loads.Loadcase>, System.Collections.Generic.List<System.Double>, System.Boolean)": {
+        "_t": "System.Reflection.MethodBase",
+        "TypeName": "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.Engine.Structure.Create, Structure_Engine, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null\", \"_bhomVersion\" : \"10.0\" }",
+        "MethodName": "LoadCombination",
+        "Parameters": [
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.Collections.Generic.IReadOnlyList`1, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"GenericArguments\" : [{ \"_t\" : \"System.Type\", \"Name\" : \"BH.oM.Structure.Loads.ICase\", \"_bhomVersion\" : \"10.0\" }], \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.Collections.Generic.IReadOnlyList`1, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"GenericArguments\" : [{ \"_t\" : \"System.Type\", \"Name\" : \"System.Double, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }], \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }"
+        ],
+        "_bhomVersion": "10.0"
+      },
+      "BH.Engine.Environment.Compute.MaptoLevel(System.Collections.Generic.List<BH.oM.Analytical.Elements.IRegion>, System.Int32)": {
+        "_t": "System.Reflection.MethodBase",
+        "TypeName": "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.Engine.Environment.Compute, Environment_Engine, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null\", \"_bhomVersion\" : \"10.0\" }",
+        "MethodName": "MapToLevel",
+        "Parameters": [
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.Collections.Generic.List`1, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"GenericArguments\" : [{ \"_t\" : \"System.Type\", \"Name\" : \"BH.oM.Analytical.Elements.IRegion\", \"_bhomVersion\" : \"10.0\" }], \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }"
+        ],
+        "_bhomVersion": "10.0"
+      },
+      "BH.Engine.Geometry.Clipper.Modify.OrientationToGlobalXY(BH.oM.Geometry.Polyline, BH.oM.Geometry.Plane, System.Double)": {
+        "_t": "System.Reflection.MethodBase",
+        "TypeName": "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.Engine.Clipper.Query, Clipper_Engine, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null\", \"_bhomVersion\" : \"10.0\" }",
+        "MethodName": "OrientationToGlobalXY",
+        "Parameters": [
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.oM.Geometry.Polyline\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.oM.Geometry.Plane\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.Double, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }"
+        ],
+        "_bhomVersion": "10.0"
+      },
+      "BH.Engine.Clipper.Compute.IsContaining(BH.oM.Geometry.Polyline, System.Collections.Generic.List<BH.oM.Geometry.Polyline>, BH.oM.Geometry.Plane, System.Double)": {
+        "_t": "System.Reflection.MethodBase",
+        "TypeName": "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.Engine.Clipper.Query, Clipper_Engine, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null\", \"_bhomVersion\" : \"10.0\" }",
+        "MethodName": "IsContaining",
+        "Parameters": [
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.oM.Geometry.Polyline\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.Collections.Generic.IEnumerable`1, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"GenericArguments\" : [{ \"_t\" : \"System.Type\", \"Name\" : \"BH.oM.Geometry.Polyline\", \"_bhomVersion\" : \"10.0\" }], \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.oM.Geometry.Plane\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.Double, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }"
+        ],
+        "_bhomVersion": "10.0"
+      },
+      "BH.Engine.Clipper.Compute.IsContaining(BH.oM.Geometry.Polyline, BH.oM.Geometry.Polyline, BH.oM.Geometry.Plane, System.Double)": {
+        "_t": "System.Reflection.MethodBase",
+        "TypeName": "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.Engine.Clipper.Query, Clipper_Engine, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null\", \"_bhomVersion\" : \"10.0\" }",
+        "MethodName": "IsContaining",
+        "Parameters": [
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.oM.Geometry.Polyline\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.Collections.Generic.IEnumerable`1, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"GenericArguments\" : [{ \"_t\" : \"System.Type\", \"Name\" : \"BH.oM.Geometry.Polyline\", \"_bhomVersion\" : \"10.0\" }], \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.oM.Geometry.Plane\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.Double, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }"
+        ],
+        "_bhomVersion": "10.0"
+      },
+      "BH.Engine.Clipper.Compute.IsContaining(BH.oM.Geometry.Polyline, System.Collections.Generic.List<BH.oM.Geometry.Point>, BH.oM.Geometry.Plane, System.Boolean, System.Double)": {
+        "_t": "System.Reflection.MethodBase",
+        "TypeName": "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.Engine.Clipper.Query, Clipper_Engine, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null\", \"_bhomVersion\" : \"10.0\" }",
+        "MethodName": "IsContaining",
+        "Parameters": [
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.oM.Geometry.Polyline\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.Collections.Generic.IEnumerable`1, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"GenericArguments\" : [{ \"_t\" : \"System.Type\", \"Name\" : \"BH.oM.Geometry.Point\", \"_bhomVersion\" : \"10.0\" }], \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.oM.Geometry.Plane\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.Double, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }"
+        ],
+        "_bhomVersion": "10.0"
+      },
+      "BH.Engine.Clipper.Query.OpenPolylineOnXY(BH.oM.Geometry.Polyline, BH.oM.Geometry.TransformMatrix, System.Double)": {
+        "_t": "System.Reflection.MethodBase",
+        "TypeName": "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.Engine.Clipper.Modify, Clipper_Engine, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null\", \"_bhomVersion\" : \"10.0\" }",
+        "MethodName": "PrepareForClipper",
+        "Parameters": [
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.oM.Geometry.Polyline\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.oM.Geometry.TransformMatrix\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.Double, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }"
+        ],
+        "_bhomVersion": "10.0"
+      },
+      "BH.Engine.Adapters.OneClickLCA.Query.CategoryLevel(BH.oM.Adapters.OneClickLCA.RICSCategory)": {
+        "_t": "System.Reflection.MethodBase",
+        "TypeName": "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.Engine.Classification.Query, Classification_Engine, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null\", \"_bhomVersion\" : \"10.0\" }",
+        "MethodName": "CategoryLevel",
+        "Parameters": [
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.oM.Classification.Element.RICSCategory\", \"_bhomVersion\" : \"10.0\" }"
+        ],
+        "_bhomVersion": "10.0"
+      },
+      "BH.Engine.Adapters.OneClickLCA.Query.CategoryForLevel(BH.oM.Adapters.OneClickLCA.RICSCategory, System.Int32)": {
+        "_t": "System.Reflection.MethodBase",
+        "TypeName": "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.Engine.Classification.Query, Classification_Engine, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null\", \"_bhomVersion\" : \"10.0\" }",
+        "MethodName": "CategoryForLevel",
+        "Parameters": [
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.oM.Classification.Element.RICSCategory\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }"
+        ],
+        "_bhomVersion": "10.0"
+      },
+      "BH.Engine.Adapters.OneClickLCA.Query.CategoryCode(BH.oM.Adapters.OneClickLCA.RICSCategory)": {
+        "_t": "System.Reflection.MethodBase",
+        "TypeName": "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.Engine.Classification.Query, Classification_Engine, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null\", \"_bhomVersion\" : \"10.0\" }",
+        "MethodName": "CategoryCode",
+        "Parameters": [
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.oM.Classification.Element.RICSCategory\", \"_bhomVersion\" : \"10.0\" }"
+        ],
+        "_bhomVersion": "10.0"
+      },
+      "BH.Engine.Adapters.OneClickLCA.Create.RICSCategory(System.String)": {
+        "_t": "System.Reflection.MethodBase",
+        "TypeName": "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.Engine.Classification.Create, Classification_Engine, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null\", \"_bhomVersion\" : \"10.0\" }",
+        "MethodName": "RICSCategory",
+        "Parameters": [
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }"
+        ],
+        "_bhomVersion": "10.0"
+      },
+      "BH.Adapter.OpenAI.OpenAIAdapter(System.String, BH.oM.Adapters.OpenAI.Authorization.IAuthorizationSource)": {
+        "_t": "System.Reflection.MethodBase",
+        "TypeName": "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.Adapter.OpenAI.OpenAIAdapter, OpenAI_Adapter, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null\", \"_bhomVersion\" : \"10.0\" }",
+        "MethodName": ".ctor",
+        "Parameters": [
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.oM.Adapters.OpenAI.Authorization.IAuthorizationSource\", \"_bhomVersion\" : \"10.0\" }"
+        ],
+        "_bhomVersion": "10.0"
+      },
+      "BH.Engine.IES.Compute.InstallPythonEnv_BHEngIES(System.Boolean, System.Boolean)": {
+        "_t": "System.Reflection.MethodBase",
+        "TypeName": "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.Engine.IES.Compute, BuroHappold_IES_Engine, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null\", \"_bhomVersion\" : \"10.0\" }",
+        "MethodName": "InstallPythonEnv_BHEngIES",
+        "Parameters": [
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"BH.oM.Python.Enums.PythonVersion\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }",
+          "{ \"_t\" : \"System.Type\", \"Name\" : \"System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089\", \"_bhomVersion\" : \"10.0\" }"
+        ],
+        "_bhomVersion": "10.0"
+      }
+    },
+    "ToOld": {
+      
+    }
+  },
+  "Property": {
+    "ToNew": {
+      "BH.oM.LifeCycleAssessment.MaterialFragments.Construction.ConstructionWasteEmissions.ResuedOnSite": "BH.oM.LifeCycleAssessment.MaterialFragments.Construction.ConstructionWasteEmissions.ReusedOnSite",
+      "BH.Revit.oM.UI.ButtonStack.Buttons": "BH.Revit.oM.UI.ButtonStack.Items"
+    },
+    "ToOld": {
+      "BH.oM.LifeCycleAssessment.MaterialFragments.Construction.ConstructionWasteEmissions.ReusedOnSite": "BH.oM.LifeCycleAssessment.MaterialFragments.Construction.ConstructionWasteEmissions.ResuedOnSite",
+      "BH.Revit.oM.UI.ButtonStack.Items": "BH.Revit.oM.UI.ButtonStack.Buttons"
+    }
+  },
+  "Dataset": {
+    "ToNew": {
+      
+    },
+    "ToOld": {
+      
+    },
+    "MessageForDeleted": {
+      
+    }
+  },
+  "MessageForDeleted": {
+    "BH.oM.Adapters.OpenAI.Output.JsonObject": "JsonObject output has been removed because JSON mode is superseded by structured outputs. Please use JsonSchema instead, which also returns valid JSON and additionally enforces its shape.",
+    "BH.Revit.Engine.MechanicalPlumbing.Query.TextProcessingAdapter()": "This method was an unused legacy and has been removed. Contact the developers if you still need it.",
+    "BH.Revit.Engine.Schematic.Compute.SetMandatoryParameters(Autodesk.Revit.DB.Element, Autodesk.Revit.DB.Element, BH.Revit.oM.Schematic.SchematicConnectivitySettings, BH.Revit.oM.Schematic.EquipmentAssemblyItem)": "This overload has been removed. Mandatory parameters are written by Compute.SetMandatoryParameters(Element, Element, SchematicConnectivitySettings).",
+    "BH.Revit.Engine.Schematic.Query.EquipmentCategory(BH.Revit.oM.Schematic.EquipmentAssemblyItem)": "This method has been removed. Equipment categories are read from the mapping element filter by Query.Categories.",
+    "BH.Revit.Engine.Schematic.Query.PlaceSymbolsInSpacesSettings()": "This method has been removed. Place symbols in spaces settings are now the type BH.Revit.oM.Schematic.PlaceSymbolsInSpacesSettings.",
+    "BH.Engine.Tagging.Compute.SuppressAreaOfOpenCurveWarning(System.Object, BH.oM.Base.Debugging.Event)": "This method has been removed during a code refactor. Please contact the developers if you still need it.",
+    "BH.Engine.Tagging.Modify.CullSortedDuplicates(System.Collections.Generic.List<BH.oM.Geometry.Point>, System.Double)": "This method has been removed during a code refactor. Please contact the developers if you still need it.",
+    "BH.Engine.Tagging.Modify.CullSortedDuplicates(System.Collections.Generic.List<BH.oM.Geometry.Point>, System.Collections.Generic.List, System.Double)": "This method has been removed during a code refactor. Please contact the developers if you still need it.",
+    "BH.Engine.Tagging.Modify.RemoveAtIndexes(System.Collections.Generic.List<System.Object>, System.Collections.Generic.List<System.Int32>)": "This method has been removed during a code refactor. Please contact the developers if you still need it.",
+    "BH.Engine.Tagging.Modify.Thicken(BH.oM.Geometry.Line, System.Double, BH.oM.Geometry.Plane)": "This method has been removed during a code refactor. Please contact the developers if you still need it.",
+    "BH.Engine.Tagging.Modify.Thicken(BH.oM.Geometry.ICurve, System.Double, BH.oM.Geometry.Plane)": "This method has been removed during a code refactor. Please contact the developers if you still need it.",
+    "BH.Engine.Tagging.Query.Bounds(System.Collections.Generic.IEnumerable<BH.oM.Geometry.Line>)": "This method has been removed during a code refactor. Please contact the developers if you still need it.",
+    "BH.Engine.Tagging.Query.BoxCorners(BH.oM.Geometry.Point, System.Double, System.Double, BH.oM.Geometry.Vector, BH.oM.Geometry.Vector)": "This method has been replaced with BoxCorners(Point, Double, Double, TagViewInfo) during a code refactor. Please update your scripts accordingly.",
+    "BH.Engine.Tagging.Query.BoxCorners(BH.oM.Geometry.Point, BH.oM.Geometry.Point)": "This method has been replaced with BoxCorners(Point, Point, TagViewInfo) during a code refactor. Please update your scripts accordingly.",
+    "BH.Engine.Tagging.Query.BoxCornersOnXY(BH.oM.Geometry.Point, BH.oM.Geometry.Point)": "This method has been removed during a code refactor. Please use BoxCorners(Point, Point, TagViewInfo) instead.",
+    "BH.Engine.Tagging.Query.Contains(BH.oM.Geometry.Polyline, BH.oM.Geometry.Polyline, System.Double)": "This method has been removed during a code refactor. Please contact the developers if you still need it.",
+    "BH.Engine.Tagging.Query.ConvexBoundaries(BH.Engine.Tagging.Shape, System.Double)": "This method has been removed during a code refactor. Please contact the developers if you still need it.",
+    "BH.Engine.Tagging.Query.EuclideanDistance(System.Double, System.Double, System.Double, System.Double, System.Double, System.Double)": "This method has been removed during a code refactor. Please contact the developers if you still need it.",
+    "BH.Engine.Tagging.Query.FirstLineIntersection(BH.oM.Geometry.Polyline, BH.oM.Geometry.Point, BH.oM.Geometry.Point, System.Double)": "This method has been removed during a code refactor. Please contact the developers if you still need it.",
+    "BH.Engine.Tagging.Query.HasLeadersIntersection(BH.oM.Tagging.BaseProvisionalTag, BH.oM.Tagging.BaseProvisionalTag)": "This method has been removed during a code refactor. Please contact the developers if you still need it.",
+    "BH.Engine.Tagging.Query.HeadIntersectsLeader(BH.oM.Tagging.BaseProvisionalTag, BH.oM.Tagging.BaseProvisionalTag, BH.oM.Tagging.TagLayoutQuality)": "This method has been removed during a code refactor. Please contact the developers if you still need it.",
+    "BH.Engine.Tagging.Query.IntersectsOrContains(BH.oM.Geometry.Polyline, BH.oM.Geometry.Line, System.Double)": "This method has been removed during a code refactor. Please contact the developers if you still need it.",
+    "BH.Engine.Tagging.Query.IntersectsOrContains(BH.oM.Geometry.Polyline, BH.oM.Geometry.Polyline, System.Double)": "This method has been removed during a code refactor. Please contact the developers if you still need it.",
+    "BH.Engine.Tagging.Query.IsOnLine(BH.oM.Geometry.Point, BH.oM.Geometry.Line, System.Double)": "This method has been removed during a code refactor. Please contact the developers if you still need it.",
+    "BH.Engine.Tagging.Query.IsParallelTo(BH.oM.Geometry.Vector, BH.oM.Geometry.Vector, System.Double)": "This method has been removed during a code refactor. Please contact the developers if you still need it.",
+    "BH.Engine.Tagging.Query.MinInternalDistance(System.Collections.Generic.List<BH.oM.Geometry.Point>)": "This method has been removed during a code refactor. Please contact the developers if you still need it.",
+    "BH.oM.Tagging.PrincipalPlane": "This enum has been removed during a code refactor: all tagging geometry is now computed against the work plane of the tagged view. Please contact the developers if you still need it.",
+    "BH.oM.Tagging.TagViewInfo": "This class has been changed during a code refactor (work plane and view vectors added) and cannot be upgraded from older versions. Please contact the developers if you still need it.",
+    "BH.oM.Tagging.TaggingInputs": "This class depends on TagViewInfo, which has been changed during a code refactor and cannot be upgraded from older versions. Please contact the developers if you still need it.",
+    "BH.UI.Revit.Query.DisciplineIconImage(BH.Revit.oM.UI.Enums.UIDiscipline)": "This method has been removed, as the discipline icon images it loaded are no longer installed. Please contact the developers if you still need it.",
+    "BH.Revit.Engine.UI.Modify.AdjustTextToWidth(System.String, System.Int32)": "This method has been deleted as a part of the UI refactor. Contact the developers in case of any issues.",
+    "BH.Revit.Engine.UI.Query.ButtonName(System.Reflection.MethodInfo, System.Int32)": "This method has been deleted as a part of the UI refactor. Contact the developers in case of any issues.",
+    "BH.Revit.oM.UI.PinnedItemInfo.BHoM_Guid": "PinnedItemInfo is not a BHoMObject any more, just an IObject. Contact the developers in case of any issues.",
+    "BH.Revit.oM.UI.PinnedItemInfo.CustomData": "PinnedItemInfo is not a BHoMObject any more, just an IObject. Contact the developers in case of any issues.",
+    "BH.Revit.oM.UI.PinnedItemInfo.Fragments": "PinnedItemInfo is not a BHoMObject any more, just an IObject. Contact the developers in case of any issues.",
+    "BH.Revit.oM.UI.PinnedItemInfo.Tags": "PinnedItemInfo is not a BHoMObject any more, just an IObject. Contact the developers in case of any issues.",
+    "BH.Revit.oM.UI.AddinManagementSettings": "Addin manager has been removed from version 10.0. Contact developers if you still need it.",
+    "BH.Revit.oM.UI.ExcelInterop.ExcelInteropResponse.Result": "Result has been replaced by TableRows, which holds only TableRow objects. ExcelInteropResponse is a transient message between Revit and the Excel interop process, so its pulled data is not carried over.",
+    "BH.Engine.Structure.Design.Eurocode2.Compute.FlangeEffectiveWidth(System.Double, System.Double, System.Double)": "This method was never completed or initiated. Method removed due to change in namespace structure.",
+    "BH.Engine.Structure.Design.Eurocode2.Create.EffectiveFlangeGeneralisedTSection(System.Double, System.Double, System.Double, System.Double, System.Double, System.Double, System.Double, BH.oM.Structure.MaterialFragments.Concrete, System.String)": "This method was never completed or initiated. Method removed due to change in namespace structure.",
+    "BH.Engine.Structure.Design.Eurocode2.Create.EffectiveFlangeGeneralisedTSection(System.Double, System.Double, System.Double, System.Double, System.Double, BH.oM.Structure.MaterialFragments.Concrete, System.String)": "This method was never completed or initiated. Method removed due to change in namespace structure.",
+    "BH.oM.Structure.FloorSystem.Utilisation": "The Utilisation class has been deleted due to restructuring of the FloorSystem classes meaning it no longer is in use. If you experience any issues meaning you need this class added back in, please raise an issue on https://github.com/BHoM/BHoM/",
+    "BH.Engine.Structure.Buildings.Create.Utilisation(System.String, System.Double, System.String, System.String, System.Collections.Generic.List<BH.oM.Structure.FloorSystem.Utilisation>) ": "The Utilisation class has been deleted due to restructuring of the FloorSystem classes meaning it no longer is in use. If you experience any issues meaning you need this class added back in, please raise an issue on  https://github.com/BHoM/BHoM/",
+    "BH.oM.Adapters.OpenStreetMap.BoundingBox": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.oM.Adapters.OpenStreetMap.CentreRadius": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.oM.Adapters.OpenStreetMap.ElementContainer": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.oM.Adapters.OpenStreetMap.IOpenStreetMapElement": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.oM.Adapters.OpenStreetMap.IOpenStreetMapRegion": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.oM.Adapters.OpenStreetMap.LineStringRadius": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.oM.Adapters.OpenStreetMap.Node": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.oM.Adapters.OpenStreetMap.Polygon": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.oM.Adapters.OpenStreetMap.QueryBuilder": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.oM.Adapters.OpenStreetMap.QueryString": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.oM.Adapters.OpenStreetMap.Relation": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.oM.Adapters.OpenStreetMap.TaggedArea": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.oM.Adapters.OpenStreetMap.Way": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.Engine.Adapters.OpenStreetMap.Convert.ToElementContainer(System.Collections.Generic.List<BH.oM.Base.CustomObject>)": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.Engine.Adapters.OpenStreetMap.Convert.ToElementContainer(System.String)": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.Engine.Adapters.OpenStreetMap.Convert.ToLatLonNode(BH.oM.Geometry.Point, System.Int32, System.Boolean)": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.Engine.Adapters.OpenStreetMap.Convert.ToQLString(BH.oM.Adapters.OpenStreetMap.IOpenStreetMapRegion)": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.Engine.Adapters.OpenStreetMap.Convert.ToQLString(System.Collections.Generic.Dictionary<System.String, System.String>)": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.Engine.Adapters.OpenStreetMap.Convert.ToQLString(BH.oM.Adapters.OpenStreetMap.IOpenStreetMapElement)": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.Engine.Adapters.OpenStreetMap.Convert.ToUTM(System.Double, System.Double, System.Int32)": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.Engine.Adapters.OpenStreetMap.Convert.ToUTMPoint(System.Double, System.Double, System.Int32)": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.Engine.Adapters.OpenStreetMap.Convert.ToUTMPoint(System.Collections.Generic.List<BH.oM.Adapters.OpenStreetMap.Node>)": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.Engine.Adapters.OpenStreetMap.Convert.ToUTMPoint(BH.oM.Adapters.OpenStreetMap.Node)": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.Engine.Adapters.OpenStreetMap.Convert.ToUTMPolyline(BH.oM.Adapters.OpenStreetMap.Way, System.Int32)": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.Engine.Adapters.OpenStreetMap.Convert.ToUTMZone(System.Collections.Generic.List<BH.oM.Adapters.OpenStreetMap.Way>)": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.Engine.Adapters.OpenStreetMap.Convert.ToUTMZone(BH.oM.Adapters.OpenStreetMap.Way)": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.Engine.Adapters.OpenStreetMap.Convert.ToUTMZone(BH.oM.Adapters.OpenStreetMap.Node)": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.Engine.Adapters.OpenStreetMap.Convert.ToUTMZone(System.Double)": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.Engine.Adapters.OpenStreetMap.Create.Node(System.Collections.Generic.Dictionary<System.String, System.String>)": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.Engine.Adapters.OpenStreetMap.Create.Node(System.Double, System.Double)": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.Engine.Adapters.OpenStreetMap.Create.QueryBuilder(BH.oM.Adapters.OpenStreetMap.IOpenStreetMapRegion, System.Collections.Generic.List<BH.oM.Adapters.OpenStreetMap.IOpenStreetMapElement>)": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.Engine.Adapters.OpenStreetMap.Create.Relation(System.Collections.Generic.Dictionary<System.String, System.String>)": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.Engine.Adapters.OpenStreetMap.Create.Way(System.Collections.Generic.Dictionary<System.String, System.String>)": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.Engine.Adapters.OpenStreetMap.Query.Area(BH.oM.Adapters.OpenStreetMap.Way)": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.Engine.Adapters.OpenStreetMap.Query.AverageNode(BH.oM.Adapters.OpenStreetMap.Way)": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit."
+  },
+  "MessageForNoUpgrade": {
+    
+  }
+}
