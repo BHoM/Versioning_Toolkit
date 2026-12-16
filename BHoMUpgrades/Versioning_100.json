@@ -1,0 +1,56 @@
+{
+  "Namespace": {
+    "ToNew": {},
+    "ToOld": {}
+  },
+  "Type": {
+    "ToNew": {},
+    "ToOld": {}
+  },
+  "Method": {
+    "ToNew": {},
+    "ToOld": {}
+  },
+  "Property": {
+    "ToNew": {},
+    "ToOld": {}
+  },
+  "MessageForDeleted": {
+    "BH.oM.Adapters.OpenStreetMap.BoundingBox": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.oM.Adapters.OpenStreetMap.CentreRadius": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.oM.Adapters.OpenStreetMap.ElementContainer": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.oM.Adapters.OpenStreetMap.IOpenStreetMapElement": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.oM.Adapters.OpenStreetMap.IOpenStreetMapRegion": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.oM.Adapters.OpenStreetMap.LineStringRadius": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.oM.Adapters.OpenStreetMap.Node": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.oM.Adapters.OpenStreetMap.Polygon": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.oM.Adapters.OpenStreetMap.QueryBuilder": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.oM.Adapters.OpenStreetMap.QueryString": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.oM.Adapters.OpenStreetMap.Relation": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.oM.Adapters.OpenStreetMap.TaggedArea": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.oM.Adapters.OpenStreetMap.Way": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.Engine.Adapters.OpenStreetMap.Convert.ToElementContainer(System.Collections.Generic.List<BH.oM.Base.CustomObject>)": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.Engine.Adapters.OpenStreetMap.Convert.ToElementContainer(System.String)": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.Engine.Adapters.OpenStreetMap.Convert.ToLatLonNode(BH.oM.Geometry.Point, System.Int32, System.Boolean)": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.Engine.Adapters.OpenStreetMap.Convert.ToQLString(BH.oM.Adapters.OpenStreetMap.IOpenStreetMapRegion)": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.Engine.Adapters.OpenStreetMap.Convert.ToQLString(System.Collections.Generic.Dictionary<System.String, System.String>)": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.Engine.Adapters.OpenStreetMap.Convert.ToQLString(BH.oM.Adapters.OpenStreetMap.IOpenStreetMapElement)": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.Engine.Adapters.OpenStreetMap.Convert.ToUTM(System.Double, System.Double, System.Int32)": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.Engine.Adapters.OpenStreetMap.Convert.ToUTMPoint(System.Double, System.Double, System.Int32)": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.Engine.Adapters.OpenStreetMap.Convert.ToUTMPoint(System.Collections.Generic.List<BH.oM.Adapters.OpenStreetMap.Node>)": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.Engine.Adapters.OpenStreetMap.Convert.ToUTMPoint(BH.oM.Adapters.OpenStreetMap.Node)": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.Engine.Adapters.OpenStreetMap.Convert.ToUTMPolyline(BH.oM.Adapters.OpenStreetMap.Way, System.Int32)": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.Engine.Adapters.OpenStreetMap.Convert.ToUTMZone(System.Collections.Generic.List<BH.oM.Adapters.OpenStreetMap.Way>)": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.Engine.Adapters.OpenStreetMap.Convert.ToUTMZone(BH.oM.Adapters.OpenStreetMap.Way)": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.Engine.Adapters.OpenStreetMap.Convert.ToUTMZone(BH.oM.Adapters.OpenStreetMap.Node)": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.Engine.Adapters.OpenStreetMap.Convert.ToUTMZone(System.Double)": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.Engine.Adapters.OpenStreetMap.Create.Node(System.Collections.Generic.Dictionary<System.String, System.String>)": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.Engine.Adapters.OpenStreetMap.Create.Node(System.Double, System.Double)": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.Engine.Adapters.OpenStreetMap.Create.QueryBuilder(BH.oM.Adapters.OpenStreetMap.IOpenStreetMapRegion, System.Collections.Generic.List<BH.oM.Adapters.OpenStreetMap.IOpenStreetMapElement>)": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.Engine.Adapters.OpenStreetMap.Create.Relation(System.Collections.Generic.Dictionary<System.String, System.String>)": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.Engine.Adapters.OpenStreetMap.Create.Way(System.Collections.Generic.Dictionary<System.String, System.String>)": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.Engine.Adapters.OpenStreetMap.Query.Area(BH.oM.Adapters.OpenStreetMap.Way)": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit.",
+    "BH.Engine.Adapters.OpenStreetMap.Query.AverageNode(BH.oM.Adapters.OpenStreetMap.Way)": "The OpenStreetMap_Toolkit has been removed from the installer. It can be built from source at: https://github.com/BHoM/OpenStreetMap_Toolkit."
+  },
+  "MessageForNoUpgrade": {}
+}
