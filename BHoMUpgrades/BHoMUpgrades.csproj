@@ -23,7 +23,6 @@
       <SkipGetTargetFrameworkProperties>true</SkipGetTargetFrameworkProperties>
     </ProjectReference>
   </ItemGroup>
-
   <ItemGroup>
     <Reference Include="Versioning_oM">
       <HintPath>$(ProgramData)\BHoM\Assemblies\Versioning_oM.dll</HintPath>
@@ -31,7 +30,6 @@
       <SpecificVersion>false</SpecificVersion>
     </Reference>
   </ItemGroup>
-
   <ItemGroup>
     <None Update="Upgrades\v31.json">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
@@ -118,9 +116,7 @@
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </None>
   </ItemGroup>
-
   <Target Name="PostBuild" AfterTargets="PostBuildEvent">
     <Exec Command="xcopy &quot;$(TargetDir)$(TargetFileName)&quot;  &quot;C:\ProgramData\BHoM\Upgrades\BHoMUpgrades\&quot; /Y&#xD;&#xA;xcopy /Y /I /S /E &quot;$(TargetDir)Upgrades&quot; &quot;C:\ProgramData\BHoM\Upgrades\BHoMUpgrades\Upgrades&quot;&#xD;&#xA;call &quot;$(SolutionDir)PostBuild\Build\PostBuild.exe&quot; ..\..\ &quot;C:\ProgramData\BHoM\Upgrades\BHoMUpgrades\Upgrades\v100.json&quot;&#xD;&#xA;" />
   </Target>
-
 </Project>
